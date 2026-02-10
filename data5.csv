@@ -1,0 +1,11 @@
+stop_name,distance_km,hour_of_day,actual_eta_min
+Stop A,2.0,8,6
+Stop B,3.5,8,9
+Stop C,5.0,8,14
+Stop D,6.5,8,17
+Stop E,8.0,8,21
+Stop F,2.5,17,7
+Stop G,4.0,17,11
+Stop H,6.0,17,16
+Stop I,8.5,17,23
+Stop J,10.0,17,27
