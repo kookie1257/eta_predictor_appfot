@@ -1,0 +1,68 @@
+═══════════════════════════════════════════════════════════════
+  GITHUB UPLOAD INSTRUCTIONS FOR ETA PREDICTOR APP
+═══════════════════════════════════════════════════════════════
+
+✅ ALREADY COMPLETED:
+- Git repository initialized
+- All files committed
+- Branch renamed to 'main'
+
+📋 NEXT STEPS:
+
+1. CREATE REPOSITORY ON GITHUB
+   -------------------------------
+   a) Open browser and go to: https://github.com/new
+   b) Repository name: eta-predictor-app
+   c) Description: AI-powered ETA predictor for bus stops
+   d) Choose Public or Private
+   e) DO NOT check "Add README" or "Add .gitignore"
+   f) Click "Create repository"
+
+2. COPY YOUR REPOSITORY URL
+   -------------------------------
+   After creating, GitHub will show a URL like:
+   https://github.com/YOUR-USERNAME/eta-predictor-app.git
+   
+   Copy this URL!
+
+3. RUN THESE COMMANDS IN TERMINAL
+   -------------------------------
+   Open PowerShell/Command Prompt in this folder and run:
+
+   git remote add origin https://github.com/YOUR-USERNAME/eta-predictor-app.git
+   git push -u origin main
+
+   (Replace YOUR-USERNAME with your actual GitHub username)
+
+4. ENTER CREDENTIALS (if asked)
+   -------------------------------
+   - Username: Your GitHub username
+   - Password: Use a Personal Access Token (not your password)
+   
+   To create a token:
+   - Go to: https://github.com/settings/tokens
+   - Click "Generate new token (classic)"
+   - Give it a name and select "repo" scope
+   - Copy the token and use it as password
+
+5. VERIFY UPLOAD
+   -------------------------------
+   Go to your repository URL in browser:
+   https://github.com/YOUR-USERNAME/eta-predictor-app
+   
+   You should see all your files!
+
+═══════════════════════════════════════════════════════════════
+
+📁 FILES IN YOUR PROJECT:
+- app.py (Streamlit application)
+- model.py (Model training script)
+- data5.csv (Dataset)
+- eta_model.pkl (Trained model)
+- README.md (Project documentation)
+- requirements.txt (Dependencies)
+- .gitignore (Git ignore rules)
+
+═══════════════════════════════════════════════════════════════
+
+Need help? Just ask me and I'll guide you through each step!
